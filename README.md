@@ -9,9 +9,13 @@ wallpaper has an intro, so the city's lights come on when it loads.
 ## Install
 
 ```
-omarchy theme install https://github.com/onelegdave/omarchy-neon-noir
+omarchy theme install https://github.com/onelegdave/omarchy-neon-noir-theme
 omarchy theme set "Neon Noir"
 ```
+
+Install from the repository URL as above to get the wallpaper intros. An
+install by name from the theme browser brings the palette and the four
+wallpapers, but not the intro videos.
 
 ## Palette
 
