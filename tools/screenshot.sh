@@ -16,7 +16,7 @@ launch foot -e btop; B=$new
 d "hl.dsp.focus({ window = \"address:$A\" })"; sleep 0.3
 launch foot -D /usr/share/omarchy -e bash -c 'clear; eza -la --icons --group-directories-first; exec bash'; C=$new
 d "hl.dsp.focus({ window = \"address:$B\" })"; sleep 0.3
-launch folio "$HOME/Projects/omarchy-neon-noir-theme"; D=$new
+launch folio "$(dirname "$(dirname "$(readlink -f "$0")")")"; D=$new
 d "hl.dsp.focus({ window = \"address:$A\" })"
 sleep 6
 hyprctl clients -j | jq -c --argjson w $ws '.[]|select(.workspace.id==$w)|{class,at,size}'
