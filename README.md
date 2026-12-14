@@ -13,9 +13,8 @@ omarchy theme install https://github.com/onelegdave/omarchy-neon-noir-theme
 omarchy theme set "Neon Noir"
 ```
 
-Install from the repository URL as above to get the wallpaper intros. An
-install by name from the theme browser brings the palette and the four
-wallpapers, but not the intro videos.
+It is also in the theme browser (menu, Install, Style, Theme), or by name:
+`omarchy theme install neon-noir`.
 
 ## Palette
 
